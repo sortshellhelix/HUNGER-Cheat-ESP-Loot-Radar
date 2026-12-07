@@ -25,4 +25,4 @@
 Ready to get started? You can download the latest stable version of the tool from the releases page.
 
 👉 **[Download HUNGER-Cheat from Releases](../../releases)**
-                         
+                          
